@@ -90,7 +90,7 @@ npm run dev
 
 Open the Swagger UI at:
 
-http://localhost:5000/api-docs
+http://localhost:5001/api-docs
 
 Authorize using JWT:
 1. Call `POST /api/auth/login` in the Swagger UI and copy the returned `token`.
